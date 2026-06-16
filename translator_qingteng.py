@@ -569,7 +569,7 @@ def run_gui() -> None:
     from tkinter import filedialog, messagebox, ttk
 
     root = tk.Tk()
-    root.title("青藤 Word 翻译")
+    root.title("Word 翻译(青藤陈个人使用，勿外传)")
     root.geometry("620x260")
     root.minsize(560, 240)
 
